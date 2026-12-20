@@ -1,0 +1,2 @@
+# Orca workspace configuration — template-only repository; no setup script or secrets required.
+setupAgentStartupPolicy: wait-for-setup

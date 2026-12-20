@@ -1,0 +1,32 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+~$*.docx
+~$*.xlsx
+.vscode/
+.idea/
+
+# Secrets (never commit real credentials; keep .env.example tracked if added)
+.env
+.env.*
+.env.local
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Local AI harness state & scratch (keep AGENTS.md, CLAUDE.md, orca.yaml tracked)
+.claude/
+CLAUDE.local.md
+.codex/
+.gemini/
+.antigravity/
+.opencode/
+.orca/
+
+# Ephemeral local sandbox & logs (keep tracked uat/ assets and .zip files)
+uat/sandbox/
+*.log
